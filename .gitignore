@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+
+# Virtual environments
+venv/
+venv_test/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Large data directories
+ais_data/
+ais_data_test/
